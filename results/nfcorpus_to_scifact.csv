@@ -1,0 +1,17 @@
+type,mix_pct,cosine_fixed,cosine_tuned,driftshield,hit_old_index,hit_updated_index
+documents,0,0.0,0.03,0.04,,
+documents,5,0.0,0.11,0.08,,
+documents,10,0.0,0.22,0.16,,
+documents,20,0.0,0.86,0.72,,
+documents,35,0.03,1.0,1.0,,
+documents,50,0.89,1.0,1.0,,
+documents,75,1.0,1.0,1.0,,
+documents,100,1.0,1.0,1.0,,
+questions,0,0.0,0.04,0.05,0.628,0.579
+questions,5,0.0,0.11,0.09,0.596,0.589
+questions,10,0.0,0.21,0.17,0.566,0.596
+questions,20,0.0,0.9,0.82,0.503,0.607
+questions,35,0.9,1.0,1.0,0.413,0.631
+questions,50,1.0,1.0,1.0,0.318,0.653
+questions,75,1.0,1.0,1.0,0.161,0.684
+questions,100,1.0,1.0,1.0,0.0,0.721
